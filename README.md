@@ -4,6 +4,12 @@ Starter framework: VitaSDK, C++17, `vita2d` (basic 2D graphics and system PGF fo
 networking via `libcurl` on top of `sceNet`/`sceSsl`. No Dear ImGui, no vitaGL,
 no HTML/CSS rendering.
 
+## Screenshots
+
+| Boards | Catalog | Thread |
+| :---: | :---: | :---: |
+| <img src="screenshots/boards.jpg" width="300" alt="Board list"> | <img src="screenshots/catalog.jpg" width="300" alt="Catalog"> | <img src="screenshots/thread.jpg" width="300" alt="Thread"> |
+
 ## What already works
 
 - Board list: `GET https://a.4cdn.org/boards.json`

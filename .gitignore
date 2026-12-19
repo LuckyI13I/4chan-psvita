@@ -1,0 +1,15 @@
+# Build directories and generated files
+/build/
+/build_vpk/
+/probe/
+/.freebuff/
+*.vpk
+*.vpk.out
+*_param.sfo
+build_info.h
+
+# Asset backups and editor/OS junk
+*~
+*.kra~
+Thumbs.db
+.DS_Store
